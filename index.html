@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#08152b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Agentic FacilityOps AI Platform | Welcome</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="apple-touch-icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body.landing {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.12), transparent 36%),
+        radial-gradient(circle at 90% 85%, rgba(16, 185, 129, 0.1), transparent 35%),
+        var(--bg);
+      display: flex;
+      flex-direction: column;
+    }
+    .land-nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 32px; background: var(--surface); border-bottom: 1px solid var(--border);
+    }
+    .land-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: var(--text); }
+    .land-main {
+      max-width: 1180px; margin: 0 auto; width: 100%; padding: 48px 24px 36px;
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(320px, 400px); gap: 36px; align-items: center; flex: 1;
+    }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 99px;
+      background: var(--blue-soft); color: var(--blue-text); font-size: 12px; font-weight: 700; margin-bottom: 16px;
+    }
+    .hero-title { font-size: 40px; line-height: 1.12; letter-spacing: -0.03em; margin: 0 0 14px; }
+    .hero-title span { color: var(--primary); }
+    .hero-desc { font-size: 15.5px; color: var(--text-secondary); margin: 0 0 24px; max-width: 580px; line-height: 1.6; }
+    .agent-chip-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 26px; }
+    .mini-agent-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+      display: flex; align-items: center; gap: 11px; box-shadow: var(--shadow);
+    }
+    .mini-dot { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 16px; }
+    .auth-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 26px;
+      box-shadow: 0 18px 40px rgba(8, 21, 43, 0.08);
+    }
+    .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; background: var(--surface-alt); border-radius: 10px; padding: 3px; margin-bottom: 18px; border: 1px solid var(--border); }
+    .auth-tab { border: none; background: transparent; padding: 8px; border-radius: 8px; font-weight: 600; font-size: 13px; cursor: pointer; color: var(--text-muted); }
+    .auth-tab.active { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .land-foot { text-align: center; padding: 16px; font-size: 12px; color: var(--text-muted); border-top: 1px solid var(--border); background: var(--surface); }
+    @media (max-width: 900px) {
+      .land-main { grid-template-columns: 1fr; padding-top: 28px; }
+      .hero-title { font-size: 30px; }
+      .agent-chip-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="landing">
+  <header class="land-nav">
+    <div class="land-brand">
+      <div class="brand-mark">AI</div>
+      <div>
+        <div>Agentic FacilityOps AI</div>
+        <div style="font-size:10px; color:var(--text-muted); font-weight:600; letter-spacing:0.08em;">BUILDING OPERATIONS AGENT NETWORK</div>
+      </div>
+    </div>
+    <div style="display:flex; align-items:center; gap:10px;">
+      <span class="db-pill" id="land-db-pill"><span class="pulse-dot"></span>Checking DB…</span>
+      <a href="dashboard.html" class="btn btn-primary btn-sm">Open Dashboard &rarr;</a>
+    </div>
+  </header>
+
+  <main class="land-main">
+    <section>
+      <div class="hero-tag">● Real-Time Local Database • Works Offline</div>
+      <h1 class="hero-title">Autonomous AI for <span>Smart, Secure &amp; Sustainable</span> Facilities</h1>
+      <p class="hero-desc">
+        Multi-agent building intelligence platform for corporate offices, IT parks, universities, and hospitals.
+        Powered by a real-time SQLite database (with automatic offline browser DB fallback) so every dashboard,
+        chart, work order, alert, and recommendation works instantly without any live demo server.
+      </p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="dashboard.html" class="btn btn-primary" onclick="quickDemoLogin(event)">Launch Command Center &rarr;</a>
+        <a href="dashboard.html#database" class="btn btn-secondary">Explore Live Database Schema</a>
+      </div>
+
+      <div class="agent-chip-grid">
+        <div class="mini-agent-card">
+          <div class="mini-dot" style="background:var(--green-soft); color:var(--green-text);">⚡</div>
+          <div><div style="font-weight:700; font-size:13px;">Energy Agent</div><div style="font-size:11.5px; color:var(--text-muted);">12.4% savings • HVAC &amp; utility analytics</div></div>
+        </div>
+        <div class="mini-agent-card">
+          <div class="mini-dot" style="background:var(--blue-soft); color:var(--blue-text);">🔧</div>
+          <div><div style="font-weight:700; font-size:13px;">Maintenance Agent</div><div style="font-size:11.5px; color:var(--text-muted);">92% MTBF • Predictive work orders</div></div>
+        </div>
+        <div class="mini-agent-card">
+          <div class="mini-dot" style="background:var(--amber-soft); color:var(--amber-text);">👥</div>
+          <div><div style="font-weight:700; font-size:13px;">Occupancy Agent</div><div style="font-size:11.5px; color:var(--text-muted);">65% avg util • Zone heatmaps</div></div>
+        </div>
+        <div class="mini-agent-card">
+          <div class="mini-dot" style="background:var(--purple-soft); color:var(--purple-text);">🛡️</div>
+          <div><div style="font-weight:700; font-size:13px;">Security Agent</div><div style="font-size:11.5px; color:var(--text-muted);">98.6% detection • CCTV &amp; access</div></div>
+        </div>
+        <div class="mini-agent-card" style="grid-column: 1 / -1;">
+          <div class="mini-dot" style="background:var(--teal-soft); color:var(--teal-text);">₹</div>
+          <div><div style="font-weight:700; font-size:13px;">Cost Optimization Agent + Facility Intelligence Engine</div><div style="font-size:11.5px; color:var(--text-muted);">23% cost reduction • Cross-agent OADAV orchestration • 8 core relational DB tables</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-card">
+      <h2 style="margin:0 0 4px; font-size:20px;">Sign in to Console</h2>
+      <p style="margin:0 0 16px; color:var(--text-muted); font-size:12.5px;">Local authentication backed by the embedded database.</p>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-login" onclick="switchAuthTab('login')">Log In</button>
+        <button class="auth-tab" id="tab-signup" onclick="switchAuthTab('signup')">Create Account</button>
+      </div>
+
+      <div id="auth-error" style="display:none; background:var(--red-soft); color:var(--red-text); padding:8px 11px; border-radius:8px; font-size:12px; margin-bottom:12px;"></div>
+
+      <form id="login-form" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input class="form-control" id="login-email" value="arjun.mehta@facilityops.ai" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input class="form-control" id="login-password" type="password" value="admin123" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top:8px;">Sign In to Dashboard</button>
+        <button type="button" class="btn btn-secondary btn-block" style="margin-top:8px;" onclick="quickDemoLogin(event)">Continue as Arjun Mehta (Instant)</button>
+      </form>
+
+      <form id="signup-form" style="display:none;" onsubmit="handleSignup(event)">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input class="form-control" id="su-name" placeholder="e.g. Preethi S" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input class="form-control" id="su-email" type="email" placeholder="name@company.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Role</label>
+          <select class="form-control" id="su-role">
+            <option>Facility Manager</option>
+            <option>Operations Lead</option>
+            <option>Energy Analyst</option>
+            <option>Security Supervisor</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input class="form-control" id="su-pass" type="password" placeholder="Create password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top:8px;">Create Local Account</button>
+      </form>
+
+      <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border); font-size:11.5px; color:var(--text-muted); text-align:center;">
+        Demo Credentials: <strong>arjun.mehta@facilityops.ai</strong> / <strong>admin123</strong>
+      </div>
+    </section>
+  </main>
+
+  <footer class="land-foot">
+    Agentic FacilityOps AI Platform • Based on preethis-code/facilityops-ai-platform + PDF Blueprint • Runs 100% locally with SQLite / Browser DB
+  </footer>
+
+  <script src="js/db.js"></script>
+  <script>
+    const landDb = new FacilityOpsDB();
+    landDb.init().then((info) => {
+      const pill = document.getElementById('land-db-pill');
+      if (info.mode === 'sqlite') {
+        pill.className = 'db-pill';
+        pill.innerHTML = '<span class="pulse-dot"></span>SQLite Live DB';
+      } else {
+        pill.className = 'db-pill local';
+        pill.innerHTML = '<span class="pulse-dot"></span>Local Browser DB (Offline)';
+      }
+    });
+
+    function switchAuthTab(tab) {
+      document.getElementById('tab-login').classList.toggle('active', tab === 'login');
+      document.getElementById('tab-signup').classList.toggle('active', tab === 'signup');
+      document.getElementById('login-form').style.display = tab === 'login' ? 'block' : 'none';
+      document.getElementById('signup-form').style.display = tab === 'signup' ? 'block' : 'none';
+      document.getElementById('auth-error').style.display = 'none';
+    }
+
+    function showErr(msg) {
+      const el = document.getElementById('auth-error');
+      el.textContent = msg;
+      el.style.display = 'block';
+    }
+
+    async function handleLogin(e) {
+      e.preventDefault();
+      try {
+        const user = await landDb.login(
+          document.getElementById('login-email').value,
+          document.getElementById('login-password').value
+        );
+        localStorage.setItem('facilityops_active_user', JSON.stringify(user));
+        window.location.href = 'dashboard.html';
+      } catch (err) {
+        showErr(err.message);
+      }
+    }
+
+    async function handleSignup(e) {
+      e.preventDefault();
+      try {
+        const user = await landDb.signup(
+          document.getElementById('su-name').value,
+          document.getElementById('su-email').value,
+          document.getElementById('su-pass').value,
+          document.getElementById('su-role').value
+        );
+        localStorage.setItem('facilityops_active_user', JSON.stringify(user));
+        window.location.href = 'dashboard.html';
+      } catch (err) {
+        showErr(err.message);
+      }
+    }
+
+    function quickDemoLogin(e) {
+      e.preventDefault();
+      localStorage.setItem('facilityops_active_user', JSON.stringify({
+        user_id: 1, full_name: 'Arjun Mehta', email: 'arjun.mehta@facilityops.ai', role: 'Facility Manager'
+      }));
+      window.location.href = 'dashboard.html';
+    }
+
+    if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>

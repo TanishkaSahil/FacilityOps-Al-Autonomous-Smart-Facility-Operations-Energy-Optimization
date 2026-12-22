@@ -1,0 +1,22 @@
+# Nested original reference clone (do not push inside this repo)
+repo/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SQLite runtime lock / journal files (auto-created by server.py)
+*.db-wal
+*.db-shm
+facilityops.db
+
+# GitHub Pages build staging folder
+_site/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

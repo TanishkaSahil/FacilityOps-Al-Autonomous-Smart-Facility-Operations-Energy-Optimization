@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: facilityops-ai-platform
+    runtime: python
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PYTHON_VERSION
+        value: 3.12.0

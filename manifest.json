@@ -1,0 +1,19 @@
+{
+  "name": "Agentic FacilityOps AI Platform",
+  "short_name": "FacilityOps AI",
+  "description": "AI-powered building operations & facility intelligence dashboard with real-time local database.",
+  "start_url": "./dashboard.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08152b",
+  "theme_color": "#08152b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
